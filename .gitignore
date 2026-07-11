@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.cache/
+
+# 大数据文件（README 已说明获取方式）
+data/raw/
+data/train.csv
+data/dev.csv
+data/test.csv
+raw.csv
+*.csv.gz
+
+# 训练权重（超过 GitHub 100MB 限制，请自行训练得到）
+checkpoints/*.pt
+*.pt
+*.bin
+*.safetensors
+
+# 日志
+logs/
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
+
+# 临时文件
+*.tmp
+*.bak
